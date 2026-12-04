@@ -116,6 +116,7 @@ This is my Leetcode repository
 | ------- |
 | [0042-trapping-rain-water](https://github.com/Yug1020/Leetcodes/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/Yug1020/Leetcodes/tree/master/0053-maximum-subarray) |
+| [0062-unique-paths](https://github.com/Yug1020/Leetcodes/tree/master/0062-unique-paths) |
 | [0139-word-break](https://github.com/Yug1020/Leetcodes/tree/master/0139-word-break) |
 | [0494-target-sum](https://github.com/Yug1020/Leetcodes/tree/master/0494-target-sum) |
 | [0509-fibonacci-number](https://github.com/Yug1020/Leetcodes/tree/master/0509-fibonacci-number) |
@@ -212,6 +213,7 @@ This is my Leetcode repository
 |  |
 | ------- |
 | [0050-powx-n](https://github.com/Yug1020/Leetcodes/tree/master/0050-powx-n) |
+| [0062-unique-paths](https://github.com/Yug1020/Leetcodes/tree/master/0062-unique-paths) |
 | [0069-sqrtx](https://github.com/Yug1020/Leetcodes/tree/master/0069-sqrtx) |
 | [0509-fibonacci-number](https://github.com/Yug1020/Leetcodes/tree/master/0509-fibonacci-number) |
 | [1248-count-number-of-nice-subarrays](https://github.com/Yug1020/Leetcodes/tree/master/1248-count-number-of-nice-subarrays) |
@@ -342,4 +344,8 @@ This is my Leetcode repository
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/Yug1020/Leetcodes/tree/master/0069-sqrtx) |
+## Combinatorics
+|  |
+| ------- |
+| [0062-unique-paths](https://github.com/Yug1020/Leetcodes/tree/master/0062-unique-paths) |
 <!---LeetCode Topics End-->
