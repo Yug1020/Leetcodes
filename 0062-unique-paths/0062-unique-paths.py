@@ -29,8 +29,10 @@ class Solution:
         # return ans
 
 
-        # dp = [[-1]*n]*m
+        # dp = [[-1]*m]*n
         # print("dp", dp)
+
+
         dp = {}
 
         def recursion(row, col):
