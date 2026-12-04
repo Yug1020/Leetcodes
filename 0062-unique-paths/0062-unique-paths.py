@@ -29,10 +29,11 @@ class Solution:
         # return ans
 
 
-        # dp = [[-1]*m]*n
-        # print("dp", dp)
 
-        dp = {}
+        # dp = {}
+
+        dp = [[-1] * n for _ in range(m)]
+        print("dp", dp)
 
         def recursion(row, col):
             # print("row", row, "col", col)
@@ -42,25 +43,25 @@ class Solution:
             if row < 0 or col < 0:
                 return 0
 
-            # if dp[row][col] != -1:
-            #     print("inside", row, col)
-                # return dp[row][col]
-                # return 1
+            # if (row, col) in dp:
+            #     return dp[(row, col)]
 
-            if (row, col) in dp:
-                return dp[(row, col)]
+            if dp[row][col] != -1:
+                print("inside", row, col)
+                return dp[row][col]
+
 
             # print("left")
             left = recursion(row, col - 1)
             # print("right")
             right = recursion(row - 1, col)
 
-            # dp[row][col] = left + right
-            # print("dp", dp)
-            # return dp[row][col]
+            dp[row][col] = left + right
+            print("dp", dp)
+            return dp[row][col]
 
-            dp[(row, col)] = left + right
-            return dp[(row, col)]
+            # dp[(row, col)] = left + right
+            # return dp[(row, col)]
 
             # print(left, "+", right, "=", left + right)
             # return left + right
