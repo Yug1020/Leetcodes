@@ -1,5 +1,7 @@
 class Solution:
     def uniquePaths(self, m: int, n: int) -> int:
+    
+    #mathmatical solution
         # if m == 1 and n == 1:
         #     return 1
 
@@ -29,41 +31,47 @@ class Solution:
         # return ans
 
 
+    # #dp approach (top-bottom approach)
 
-        # dp = {}
+    #     dp = {}
+    #     # dp = [[-1] * n for _ in range(m)]
 
-        dp = [[-1] * n for _ in range(m)]
-        print("dp", dp)
+    #     def recursion(row, col):
+    #         if row == 0 and col == 0:
+    #             return 1
 
-        def recursion(row, col):
-            # print("row", row, "col", col)
-            if row == 0 and col == 0:
-                return 1
+    #         if row < 0 or col < 0:
+    #             return 0
 
-            if row < 0 or col < 0:
-                return 0
+    #         # if dp[row][col] != -1:
+    #         #     return dp[row][col]
 
-            # if (row, col) in dp:
-            #     return dp[(row, col)]
+    #         if (row, col) in dp:
+    #             return dp[(row, col)]
 
-            if dp[row][col] != -1:
-                print("inside", row, col)
-                return dp[row][col]
+    #         left = recursion(row, col - 1)
+    #         right = recursion(row - 1, col)
 
+    #         # dp[row][col] = left + right
+    #         # # print("dp", dp)
+    #         # return dp[row][col]
 
-            # print("left")
-            left = recursion(row, col - 1)
-            # print("right")
-            right = recursion(row - 1, col)
+    #         dp[(row, col)] = left + right
+    #         return dp[(row, col)]
 
-            dp[row][col] = left + right
-            print("dp", dp)
-            return dp[row][col]
+    #     return recursion(m - 1, n - 1)
 
-            # dp[(row, col)] = left + right
-            # return dp[(row, col)]
+    #dp approach (bottom-up approach)
 
-            # print(left, "+", right, "=", left + right)
-            # return left + right
+        dp = [[0] * n for _ in range(m)]
 
-        return recursion(m - 1, n - 1)
+        for row in range(m):
+            for col in range(n):
+                if row == 0 and col == 0:
+                    dp[0][0] = 1
+                else:
+                    up = dp[row - 1][col] if row > 0 else 0
+                    left = dp[row][col - 1] if col > 0 else 0
+                    dp[row][col] = up + left
+
+        return dp[m - 1][n - 1]
