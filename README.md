@@ -33,6 +33,7 @@ This is my Leetcode repository
 | [0494-target-sum](https://github.com/Yug1020/Leetcodes/tree/master/0494-target-sum) |
 | [0560-subarray-sum-equals-k](https://github.com/Yug1020/Leetcodes/tree/master/0560-subarray-sum-equals-k) |
 | [0733-flood-fill](https://github.com/Yug1020/Leetcodes/tree/master/0733-flood-fill) |
+| [0746-min-cost-climbing-stairs](https://github.com/Yug1020/Leetcodes/tree/master/0746-min-cost-climbing-stairs) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/Yug1020/Leetcodes/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0904-fruit-into-baskets](https://github.com/Yug1020/Leetcodes/tree/master/0904-fruit-into-baskets) |
 | [0912-sort-an-array](https://github.com/Yug1020/Leetcodes/tree/master/0912-sort-an-array) |
@@ -122,6 +123,7 @@ This is my Leetcode repository
 | [0139-word-break](https://github.com/Yug1020/Leetcodes/tree/master/0139-word-break) |
 | [0494-target-sum](https://github.com/Yug1020/Leetcodes/tree/master/0494-target-sum) |
 | [0509-fibonacci-number](https://github.com/Yug1020/Leetcodes/tree/master/0509-fibonacci-number) |
+| [0746-min-cost-climbing-stairs](https://github.com/Yug1020/Leetcodes/tree/master/0746-min-cost-climbing-stairs) |
 | [3524-find-x-value-of-array-i](https://github.com/Yug1020/Leetcodes/tree/master/3524-find-x-value-of-array-i) |
 ## Backtracking
 |  |
