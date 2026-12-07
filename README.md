@@ -17,6 +17,7 @@ This is my Leetcode repository
 | [0040-combination-sum-ii](https://github.com/Yug1020/Leetcodes/tree/master/0040-combination-sum-ii) |
 | [0042-trapping-rain-water](https://github.com/Yug1020/Leetcodes/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/Yug1020/Leetcodes/tree/master/0053-maximum-subarray) |
+| [0055-jump-game](https://github.com/Yug1020/Leetcodes/tree/master/0055-jump-game) |
 | [0063-unique-paths-ii](https://github.com/Yug1020/Leetcodes/tree/master/0063-unique-paths-ii) |
 | [0075-sort-colors](https://github.com/Yug1020/Leetcodes/tree/master/0075-sort-colors) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/Yug1020/Leetcodes/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
@@ -121,6 +122,7 @@ This is my Leetcode repository
 | ------- |
 | [0042-trapping-rain-water](https://github.com/Yug1020/Leetcodes/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/Yug1020/Leetcodes/tree/master/0053-maximum-subarray) |
+| [0055-jump-game](https://github.com/Yug1020/Leetcodes/tree/master/0055-jump-game) |
 | [0062-unique-paths](https://github.com/Yug1020/Leetcodes/tree/master/0062-unique-paths) |
 | [0063-unique-paths-ii](https://github.com/Yug1020/Leetcodes/tree/master/0063-unique-paths-ii) |
 | [0120-triangle](https://github.com/Yug1020/Leetcodes/tree/master/0120-triangle) |
@@ -290,6 +292,7 @@ This is my Leetcode repository
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/Yug1020/Leetcodes/tree/master/0011-container-with-most-water) |
+| [0055-jump-game](https://github.com/Yug1020/Leetcodes/tree/master/0055-jump-game) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Yug1020/Leetcodes/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/Yug1020/Leetcodes/tree/master/2091-removing-minimum-and-maximum-from-array) |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/Yug1020/Leetcodes/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
