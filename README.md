@@ -22,6 +22,7 @@ This is my Leetcode repository
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/Yug1020/Leetcodes/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/Yug1020/Leetcodes/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Yug1020/Leetcodes/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+| [0120-triangle](https://github.com/Yug1020/Leetcodes/tree/master/0120-triangle) |
 | [0136-single-number](https://github.com/Yug1020/Leetcodes/tree/master/0136-single-number) |
 | [0139-word-break](https://github.com/Yug1020/Leetcodes/tree/master/0139-word-break) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Yug1020/Leetcodes/tree/master/0153-find-minimum-in-rotated-sorted-array) |
@@ -122,6 +123,7 @@ This is my Leetcode repository
 | [0053-maximum-subarray](https://github.com/Yug1020/Leetcodes/tree/master/0053-maximum-subarray) |
 | [0062-unique-paths](https://github.com/Yug1020/Leetcodes/tree/master/0062-unique-paths) |
 | [0063-unique-paths-ii](https://github.com/Yug1020/Leetcodes/tree/master/0063-unique-paths-ii) |
+| [0120-triangle](https://github.com/Yug1020/Leetcodes/tree/master/0120-triangle) |
 | [0139-word-break](https://github.com/Yug1020/Leetcodes/tree/master/0139-word-break) |
 | [0198-house-robber](https://github.com/Yug1020/Leetcodes/tree/master/0198-house-robber) |
 | [0494-target-sum](https://github.com/Yug1020/Leetcodes/tree/master/0494-target-sum) |
