@@ -125,6 +125,7 @@ This is my Leetcode repository
 | [0055-jump-game](https://github.com/Yug1020/Leetcodes/tree/master/0055-jump-game) |
 | [0062-unique-paths](https://github.com/Yug1020/Leetcodes/tree/master/0062-unique-paths) |
 | [0063-unique-paths-ii](https://github.com/Yug1020/Leetcodes/tree/master/0063-unique-paths-ii) |
+| [0072-edit-distance](https://github.com/Yug1020/Leetcodes/tree/master/0072-edit-distance) |
 | [0120-triangle](https://github.com/Yug1020/Leetcodes/tree/master/0120-triangle) |
 | [0139-word-break](https://github.com/Yug1020/Leetcodes/tree/master/0139-word-break) |
 | [0198-house-robber](https://github.com/Yug1020/Leetcodes/tree/master/0198-house-robber) |
@@ -173,6 +174,7 @@ This is my Leetcode repository
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Yug1020/Leetcodes/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0020-valid-parentheses](https://github.com/Yug1020/Leetcodes/tree/master/0020-valid-parentheses) |
+| [0072-edit-distance](https://github.com/Yug1020/Leetcodes/tree/master/0072-edit-distance) |
 | [0076-minimum-window-substring](https://github.com/Yug1020/Leetcodes/tree/master/0076-minimum-window-substring) |
 | [0139-word-break](https://github.com/Yug1020/Leetcodes/tree/master/0139-word-break) |
 | [0387-first-unique-character-in-a-string](https://github.com/Yug1020/Leetcodes/tree/master/0387-first-unique-character-in-a-string) |
