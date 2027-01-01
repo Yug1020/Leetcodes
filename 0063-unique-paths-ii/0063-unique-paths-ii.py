@@ -1,30 +1,48 @@
 class Solution:
     def uniquePathsWithObstacles(self, obstacleGrid: list[list[int]]) -> int:
-        if obstacleGrid == [[1]]:
+        cols = len(obstacleGrid[0])
+        rows = len(obstacleGrid)
+
+        if obstacleGrid[0][0] == 1:
             return 0
 
-        row = len(obstacleGrid)
-        col = len(obstacleGrid[0])
+        if rows == 1 and cols == 1:
+            return 1
 
-        dp = {}
+    # #Memoization
+    #     dp = [[-1] * cols for _ in range(rows)]
 
-        def recursion(row, col):
-            if row == 0 and col == 0 and obstacleGrid[0][0] != 1:
-                return 1
+    #     def recursion(row, col):
+    #         if row == 0 and col == 0:
+    #             return 1
 
-            if obstacleGrid[row][col] == 1:
-                return 0
+    #         if row < 0 or row > rows or col < 0 or col > cols or obstacleGrid[row][col] == 1:
+    #             return 0
+
+    #         if dp[row][col] != -1:
+    #             return dp[row][col]
             
-            if row < 0 or col < 0:
-                return 0
-            
-            if (row, col) in dp:
-                return dp[(row, col)]
+    #         up = recursion(row, col - 1)
+    #         left = recursion(row - 1, col)
 
-            up = recursion(row - 1, col)
-            left = recursion(row, col - 1)
+    #         dp[row][col] = up + left
+    #         return dp[row][col]
+        
+    #     return recursion(rows - 1, cols - 1)
 
-            dp[(row, col)] = up + left
-            return dp[(row, col)]
+    #Tabulation Method
+        dp = [[0] * cols for _ in range(rows)]
+        dp[0][0] = 1
 
-        return recursion(row - 1, col - 1)
+        for row in range(rows):
+            for col in range(cols):
+                if row == 0 and col == 0:
+                    continue
+                else:
+                    if obstacleGrid[row][col] != 1:
+                        up = dp[row][col - 1]
+                        left = dp[row - 1][col]
+    
+                        dp[row][col] = up + left
+
+        return dp[-1][-1]
